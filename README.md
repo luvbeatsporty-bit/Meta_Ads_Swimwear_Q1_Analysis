@@ -9,6 +9,10 @@ Python 作品集项目 | Pandas、Matplotlib、双比例 Z 检验
 2. 用户转化漏斗：构建 6 阶段对数刻度漏斗，定位从展示到最终购买过程中流失最严重的环节。
 3. 素材 A/B 显著性检验：使用双比例 Z 检验比较视频素材与静态图片的 CTR，区分真实表现差异与随机波动。
 
+月度复盘：spend 与 Meta 归因 GMV 的月度对比，以及 ROAS 与 CTR 的月度走势。
+
+![月度花费、GMV、ROAS 与 CTR](assets/readme/monthly-performance.png)
+
 ## 技术栈
 Python | Pandas | Matplotlib | NumPy | SciPy
 - 数据清洗：去重、过滤异常样本、处理缺失值，并计算派生指标（ROAS、CTR、转化率）。
@@ -17,8 +21,22 @@ Python | Pandas | Matplotlib | NumPy | SciPy
 
 ## 关键发现
 1. 市场表现：澳大利亚的 ROAS 最高。德国的广告花费低效问题更明显，但所有主要市场的 ROAS 均高于盈亏平衡点。
+
+各国 spend 与 ROAS 分布及 ROAS 排名（AU 最高、DE 最低）。
+
+![国家花费与 ROAS 表现](assets/readme/country-roas.png)
+
 2. 转化瓶颈：用户流失最严重的环节是 Landing Page → Add-to-Cart，转化率仅为 9.69%。这是核心优化目标。
+
+6 阶段对数刻度转化漏斗，逐步标注阶段转化率。
+
+![六阶段转化漏斗](assets/readme/conversion-funnel.png)
+
 3. 素材洞察：视频素材的 CTR 为 2.250%，静态图片为 2.151%，差异具有统计显著性（$p < 0.05$），视频表现更优。
+
+视频与静态素材 CTR 对比（含 95% 置信区间）。
+
+![素材 A/B 测试 CTR 对比](assets/readme/creative-ab-test-ctr.png)
 
 ## 业务建议
 ✅ 将更多预算转向澳大利亚，以扩大盈利回报。
